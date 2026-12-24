@@ -9,6 +9,9 @@
   "author": "Sascha Knott",
   "license": "MIT",
   "dependencies": {
-    "iota-auth": "^1.2.1"
+    "iota-auth": "^2.0.0"
+  },
+  "overrides": {
+    "crypto-js": "^4.2.0"
   }
 }
